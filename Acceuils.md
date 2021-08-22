@@ -3,5 +3,5 @@
 ## **Bienvenue sur le Wiki de Escarbot !**
 
 ### Sommaires.
-[Commandes]()
+[Commandes](https://github.com/NaulaN/Escarbot-py/wiki/Commandes)
 
