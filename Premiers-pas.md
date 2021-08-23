@@ -20,7 +20,7 @@
 
 ![Illustration join2](https://eapi.pcloud.com/getpubthumb?code=XZzuq0Z3F7EzRixxR5i9HPqyxAgaXYoREUk&linkpassword=undefined&size=391x79&crop=0&type=auto)
 
-* ❔ Vous avez sélectionnez votre serveur ? 😉 Super, désormais cliquez sur `autorisé` pour autorisé les permissions que le bot pourra avoir.
+* ❔ Vous avez sélectionnez votre serveur ? 😉 Super, désormais cliquez sur `autoriser` qui permet de mettre les bonnes permissions que le bot pourra avoir.
 * ✅ Cochez vous n’êtes pas un Bot et voilà Escarbot est dans votre serveur !
 
 ![Illustration join3](https://eapi.pcloud.com/getpubthumb?code=XZLuq0ZDRbLImXmAqRekASGqVuy1BUnrj2y&linkpassword=undefined&size=411x619&crop=0&type=auto)
