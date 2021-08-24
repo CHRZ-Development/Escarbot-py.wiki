@@ -90,3 +90,22 @@
 ❗ | Pour la valeurs `can_execute_command` vous devez faire comme cette exemple `"ping,serverinfo"` pour attribué plusieurs commandes pour ce rôle.
 
 ❌ | Si une valeur entrer est incorrecte, le bot vous renvoie un message d'erreur.
+
+***
+
+#### `!get`
+```command
+> !get roles ...
+```
+❓ | Permet de prendre des informations sur de nombreuse choses.
+#### Les sous commandes disponible.
+* [!get roles](#get-roles)
+
+***
+
+#### `!get roles`
+```command
+> !get roles `Optionnal: <roles_id>`
+```
+❓ | Permet de faire une liste des rôles déjà attribué.
+❌ | Si aucun nom est spécifier, lors de l'affichage du rôle dans role_name, il y aura `NameError`
