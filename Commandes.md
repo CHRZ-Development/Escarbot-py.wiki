@@ -1,14 +1,28 @@
 # Section commandes
 
 ##### `!ban`
-* Utilisation: `!ban <member_id> <days> <information>`
-* Permet de ban depuis où est exécuté la commande, une personne.
+> Utilisation: `!ban <member_id> <days> <reason>`
+```command
+> !ban 302050872383242240 1 "Python est le meilleurs langage"
+```
+Permet de ban, dans la guild où est exécuté la commande, une personne.
+
+***
 
 ##### `!unban`
-* 
+> Utilisation: `!unban 302050872383242240`
+```command
+> !unban 302050872383242240
+```
+Permet de unban, dans la guild où est exécuté la commande, une personne.
+
+***
 
 ##### `!mute`
-* 
+> Utilisation: `!mute <member_id> <hours> <reason>
+```command
+> !mute 302050872383242240 1 "Tu utilise MEE6"
+```
 
 ##### `!attribute role`
 * Utilisation: `!attribute role <role_id> <emoji_label> <information> <permission>`
