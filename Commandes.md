@@ -1,4 +1,4 @@
-# Section commandes
+# Référence des commandes.
 
 ## Sommaires
 * [!ban](#ban)
@@ -7,33 +7,56 @@
 * [!attribute](#attribute)
    * [!attribute rôle](#attribute-role)
 
-##### `!ban`
-> Utilisation: `!ban <member_id> <days> <reason>`
+
+#### `!ban`
+> Utilisation 👉 `!ban <member_id> <days> <reason>`
 ```command
 > !ban 302050872383242240 1 "Python est le meilleurs langage"
 ```
-Permet de ban, dans la guild où est exécuté la commande, une personne.
+❓ | Permets de bannir, si ID de l'utilisateur spécifié dans la commande est valide, dans la guild où est exécutée la commande, une personne.
+
 
 ***
 
-##### `!unban`
-> Utilisation: `!unban 302050872383242240`
+
+#### `!unban`
+> Utilisation 👉 `!unban 302050872383242240`
 ```command
 > !unban 302050872383242240
 ```
-Permet de unban, dans la guild où est exécuté la commande, une personne.
+❓ | Permet de unban, dans la guild où est exécuté la commande, une personne.
+
 
 ***
 
-##### `!mute`
-> Utilisation: `!mute <member_id> <hours> <reason>
+
+#### `!mute`
+> Utilisation 👉 `!mute <member_id> <hours> <reason>
 ```command
 > !mute 302050872383242240 1 "Tu utilise MEE6"
 ```
-Permets si ID de l'utilisateur spécifié dans la commande est valide, d'enlever les permissions d'envoyer les messages
+❓ | Permets, si ID de l'utilisateur spécifié dans la commande est valide, d'enlever les permissions d'envoyer les messages
+
 
 ***
 
-##### `!attribute role`
-* Utilisation: `!attribute role <role_id> <emoji_label> <information> <permission>`
-* Permet d'attribué des rôles pour le système du bot.
+
+#### `!attribute`
+> Utilisation 👉 `!attribute <subcommand>`
+```command
+> !attribute role ...
+```
+❓ | Permet d'attribué de nombreuse choses.
+Les sous commandes disponible.
+* [!attribute role](#attribute-role)
+
+
+***
+
+
+#### `!attribute role`
+> Utilisation 👉 `!attribute role <role_id> <emoji_label> <information> <permission>`
+```command
+> !attribute role 858744442462666753 ❔ "Ce role permet de faire rien" "mute,ban,ping"
+```
+❓ | Permet d'attribué des rôles pour le système du bot.
