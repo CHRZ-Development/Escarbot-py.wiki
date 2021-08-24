@@ -1,5 +1,5 @@
 ### Sommaires.
 * [Premiers pas](https://github.com/NaulaN/Escarbot-py/wiki)
-* [Commandes]()
-    * [!attribute]()
+* [Commandes](https://github.com/NaulaN/Escarbot-py/wiki/Commandes)
+    * [!attribute](https://github.com/NaulaN/Escarbot-py/wiki/Commandes)
         * [!attribute role]()
