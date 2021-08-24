@@ -1,4 +1,5 @@
 En écriture
 
-`!attribute role`
-Permet d'attribué des rôles pour le système du bot.
+##### `!attribute role`
+* Utilisation: `!attribute role <role_id> <emoji_label> <information> <permission>`
+* Permet d'attribué des rôles pour le système du bot.
