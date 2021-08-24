@@ -57,6 +57,6 @@
 #### `!attribute role`
 > Utilisation 👉 `!attribute role <role_id> <emoji_label> <information> <permission>`
 ```command
-> !attribute role 858744442462666753 ❔ "Ce role permet de faire rien" "mute,ban,ping"
+> !attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" "mute,ban,ping"
 ```
-❓ | Permet d'attribué des rôles pour le système du bot.
+❓ | Permet d'attribué des rôles pour le système du bot et permet d'attribué des permissions d’exécuté des commandes si le champs n'est pas vide (`!attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" ""`)
