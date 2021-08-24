@@ -79,4 +79,10 @@
 ```command
 > !edit role 858744442462666753 can_execute_command "mute,ban,ping"
 ```
-❓ | Permets de modifier des informations qui ont été enregistrées grâce à `! attribute`, des informations mauvaises ou changées par le propriétaire ou un membre de l'équipe de modération ou/et administratrices
+❓ | Permets de modifier des informations qui ont été enregistrées grâce à `!attribute`, des informations mauvaises ou changées par le propriétaire ou un membre de l'équipe de modération ou/et administratrices
+#### Les valeurs qui peuvent êtres modifier:
+* **role_name**
+* **role_id**
+* **emoji**
+* **info**
+* **can_execute_command**
