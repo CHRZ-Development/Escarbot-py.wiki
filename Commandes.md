@@ -2,9 +2,9 @@
 
 
 ## Sommaires
-* [!ping | /ping](#ping--ping)
-* [!serverinfo | /serverinfo](#serverinfo--serverinfo)
-* [!userinfo | /userinfo](#userinfo--userinfo)
+* [!ping  |  /ping](#ping--ping)
+* [!serverinfo  |  /serverinfo](#serverinfo--serverinfo)
+* [!userinfo  |  /userinfo](#userinfo--userinfo)
 * [!ban](#ban)
 * [!unban](#unban)
 * [!mute](#mute)
