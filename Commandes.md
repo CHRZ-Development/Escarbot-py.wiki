@@ -65,6 +65,7 @@ Output:
 ❓ | Permets de bannir, si ID de l'utilisateur spécifié dans la commande est valide, dans la guild où est exécutée la commande, une personne.
 
 ❗ | Si vous n'avez pas le compte en mode développeur, vous pouvez utiliser: [!userinfo ou /userinfo](#userinfo--userinfo) pour avoir des informations que vous avez pas accès ou mentionnez le membre dans `<member_id>` pour pouvoir le bannir plus simplement.
+  
   | Envoie un message à l'utilisateur banni·e du serveur si le Bot à la permission de le faire.
 
 ❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
