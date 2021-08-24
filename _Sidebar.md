@@ -6,3 +6,7 @@
     * [!mute](https://github.com/NaulaN/Escarbot-py/wiki/Commandes#mute)
     * [!attribute](https://github.com/NaulaN/Escarbot-py/wiki/Commandes#attribute)
         * [!attribute role](https://github.com/NaulaN/Escarbot-py/wiki/Commandes#attribute-role)
+    * [!edit](https://github.com/NaulaN/Escarbot-py/wiki/Commandes#edit)
+        * [!edit role](https://github.com/NaulaN/Escarbot-py/wiki/Commandes#edit-role)
+    * [!get](#https://github.com/NaulaN/Escarbot-py/wiki/Commandes#get)
+        * [!get roles](#https://github.com/NaulaN/Escarbot-py/wiki/Commandes#get-roles)
