@@ -232,6 +232,10 @@ Output:
 ```command
 > !get roles Optionnal: "879152886486016030,879149943179345920"
 ```
+Output:
+
+![Output-get-roles](https://eapi.pcloud.com/getpubthumb?code=XZG860ZdX7oXMlaCoHtpN8turJFGk9louLk&linkpassword=undefined&size=579x223&crop=0&type=auto)
+
 ❓ | Permet de faire une liste des rôles déjà attribué.
 
 ❌ | Si aucun nom est spécifier, lors de l'affichage du rôle dans `role_name`, il y aura `NameError`
