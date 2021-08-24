@@ -157,7 +157,7 @@ Output:
 ```
 ❓ | Permet d'attribué des rôles pour le système du bot et permet d'attribué des permissions d’exécuté des commandes si le champs n'est pas vide (`!attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" ""`)
 
-❗ | Pour ne pas vous cassé la tête a entrer un par un les commandes, vous pouvez mettre "*" pour que le rôle aies toutes les autorisations à exécuté toutes les commandes disponible hors des commandes `owner only`.
+❗ | Pour ne pas vous cassé la tête a entrer un par un les commandes, vous pouvez mettre `"*"` pour que le rôle aies toutes les autorisations à exécuté toutes les commandes disponible hors des commandes `propriétaire uniquement`.
 
 ❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
 
