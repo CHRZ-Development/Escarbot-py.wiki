@@ -29,11 +29,15 @@
 
 
 #### `!unban`
-> Utilisation 👉 `!unban 302050872383242240`
+> Utilisation 👉 `!unban <role_id>`
 ```command
 > !unban 302050872383242240
 ```
 ❓ | Permet de unban, dans la guild où est exécuté la commande, une personne.
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Pour l'utiliser cette commande, s'il vous plaît, veuillez voir [!attribute role](#attribute-role) si vous êtes le propriétaire du serveur.
 
 
 ***
@@ -46,6 +50,10 @@
 ```
 ❓ | Permets, si ID de l'utilisateur spécifié dans la commande est valide, d'enlever les permissions d'envoyer les messages
 
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Pour l'utiliser cette commande, s'il vous plaît, veuillez voir [!attribute role](#attribute-role) si vous êtes le propriétaire du serveur.
+
 
 ***
 
@@ -56,6 +64,11 @@
 > !attribute role ...
 ```
 ❓ | Permet d'attribué de nombreuse choses.
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
+
 #### Les sous commandes disponible.
 * [!attribute role](#attribute-role)
 
@@ -70,6 +83,10 @@
 ```
 ❓ | Permet d'attribué des rôles pour le système du bot et permet d'attribué des permissions d’exécuté des commandes si le champs n'est pas vide (`!attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" ""`)
 
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
+
 
 ***
 
@@ -80,6 +97,11 @@
 > !edit role ...
 ```
 ❓ | Permet de modifié des valeurs sur de nombreuse choses.
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
+
 #### Les sous commandes disponible.
 * [!edit role](#edit-role)
 
@@ -92,7 +114,12 @@
 ```command
 > !edit role 858744442462666753 can_execute_command "mute,ban,ping"
 ```
-❓ | Permets de modifier des informations qui ont été enregistrées grâce à `!attribute`, des informations mauvaises ou changées par le propriétaire ou un membre de l'équipe de modération ou/et administratrices
+❓ | Permets de modifier des informations qui ont été enregistrées grâce à `!attribute role`, des informations mauvaises ou changées par le propriétaire ou un membre de l'équipe de modération ou/et administratrices.
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions, si vous avez rentrer un mauvais identifiant.
+
+📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
+
 #### Les valeurs qui peuvent êtres modifier:
 * `can_execute_command`
 * `role_name`
@@ -101,8 +128,6 @@
 * `info`
 
 ❗ | Pour la valeurs `can_execute_command` vous devez faire comme cette exemple `"ping,serverinfo"` pour attribué plusieurs commandes pour ce rôle.
-
-❌ | Si une valeur entrer est incorrecte, le bot vous renvoie un message d'erreur.
 
 
 ***
@@ -113,6 +138,11 @@
 > !get roles ...
 ```
 ❓ | Permet de prendre des informations sur de nombreuse choses.
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
+
 #### Les sous commandes disponible.
 * [!get roles](#get-roles)
 
@@ -126,4 +156,7 @@
 ```
 ❓ | Permet de faire une liste des rôles déjà attribué.
 
-❌ | Si aucun nom est spécifier, lors de l'affichage du rôle dans role_name, il y aura `NameError`
+❌ | Si aucun nom est spécifier, lors de l'affichage du rôle dans `role_name`, il y aura `NameError`
+   | Cette commande vous renvoie une erreur si vous n'avez pas les permissions, si vous avez rentrer un mauvais identifiant.
+
+📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
