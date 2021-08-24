@@ -1,7 +1,7 @@
 # Section commandes
 
 ##### `!ban`
-* Utilisation: `!ban <member_id> <days> <information>
+* Utilisation: `!ban <member_id> <days> <information>`
 * Permet de ban depuis où est exécuté la commande, une personne.
 
 ##### `!unban`
