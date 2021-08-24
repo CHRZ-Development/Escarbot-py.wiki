@@ -134,6 +134,7 @@
 
 
 #### `!get`
+> Utilisation 👉 `!get <subcommand>`
 ```command
 > !get roles ...
 ```
@@ -151,8 +152,9 @@
 
 
 #### `!get roles`
+> Utilisation 👉 `!get roles Optionnal: <list_roles>`
 ```command
-> !get roles Optionnal: <roles_id>
+> !get roles Optionnal: "879152886486016030,879149943179345920"
 ```
 ❓ | Permet de faire une liste des rôles déjà attribué.
 
