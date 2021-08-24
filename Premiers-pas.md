@@ -29,5 +29,6 @@
 ### Comment l'utilisé ?
 > Le bot au début doit avoir une configuration particulière !
 
-Le premier rôle que vous allez mettre est le rôle le plus important, le premier rôle doit êtres un rôle que par défaut, tous le monde doit avoir, par exemple, le rôle `membre`
-La commande que vous devez utilisez est `!attribute role <member_id> <emoji_label> <informations> <permissions>`
+Le premier rôle que vous allez mettre est le rôle le plus important, le premier rôle doit être un rôle que par défaut, tout le monde doit avoir, par exemple, le rôle `membre`
+La commande que vous devez utiliser est `!attribute role <member_id> <emoji_label> <informations> <permissions>`
+* Pour plus de détails aller dans [commandes](https://github.com/NaulaN/Escarbot-py/wiki/Commandes) !
