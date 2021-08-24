@@ -70,7 +70,7 @@
 ```
 ❓ | Permet de modifié des valeurs sur de nombreuse choses.
 #### Les sous commandes disponible.
-* [!editrole](#edit-role)
+* [!edit role](#edit-role)
 
 ***
 
