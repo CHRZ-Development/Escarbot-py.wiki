@@ -4,6 +4,7 @@
 ## Sommaires
 * [!ping | /ping](#ping--ping)
 * [!serverinfo | /serverinfo](#serverinfo--serverinfo)
+* [!userinfo | /userinfo](#userinfo--userinfo)
 * [!ban](#ban)
 * [!unban](#unban)
 * [!mute](#mute)
@@ -37,6 +38,7 @@ Output:
 
 
 #### `!serverinfo` | `/serverinfo`
+> Utilisation 👉 `!serverinfo` or `/serverinfo`
 ```command
 > !serverinfo
 ```
@@ -47,7 +49,29 @@ Output:
 
 ![Output-serverinfo-command](https://eapi.pcloud.com/getpubthumb?code=XZ8z60Z3Hae3kGoLFjML3mYWKlPWHcUhSzX&linkpassword=undefined&size=633x374&crop=0&type=auto)
 
-❓ | Permets d'avoir des informations non disponible et en détails grâce à cette commande
+❓ | Permets d'avoir des informations non disponible et en détails sur un serveur grâce à cette commande.
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Pour l'utiliser cette commande, s'il vous plaît, veuillez voir [!attribute role](#attribute-role) si vous êtes le propriétaire du serveur.
+
+
+***
+
+
+#### `!userinfo` | `/userinfo`
+> Utilisation 👉 `!userinfo` or `/userinfo`
+```command
+> !serverinfo @JeSuisUnUser or 302050872383242240 
+```
+```command
+> /serverinfo @JeSuisUnUser or 302050872383242240 
+```
+Output:
+
+![Output-userinfo-command](https://eapi.pcloud.com/getpubthumb?code=XZ5460ZOkvhN7OaSbjry0Vknj5JGpFwaNBV&linkpassword=undefined&size=634x509&crop=0&type=auto)
+
+❓ | Permets d'avoir des informations non disponible et en détails sur un utilisateur grâce à cette commande.
 
 ❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
 
