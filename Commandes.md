@@ -2,7 +2,7 @@
 
 
 ## Sommaires
-* [!ping](#ping)
+* [!ping | /ping](#ping)
 * [!ban](#ban)
 * [!unban](#unban)
 * [!mute](#mute)
@@ -13,10 +13,13 @@
 * [!get](#get)
    * [!get roles](#get-roles)
 
-#### `!ping`
-> Utilisation 👉 `!ping`
+#### `!ping` | `/ping`
+> Utilisation 👉 `!ping` or `/ping`
 ```command
 > !ping
+```
+```command
+> /ping
 ```
 Output:
 
