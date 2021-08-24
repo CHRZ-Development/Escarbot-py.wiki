@@ -1,5 +1,6 @@
 # Référence des commandes.
 
+
 ## Sommaires
 * [!ban](#ban)
 * [!unban](#unban)
@@ -11,6 +12,7 @@
 * [!get](#get)
    * [!get roles](#get-roles)
 
+
 #### `!ban`
 > Utilisation 👉 `!ban <member_id> <days> <reason>`
 ```command
@@ -18,7 +20,10 @@
 ```
 ❓ | Permets de bannir, si ID de l'utilisateur spécifié dans la commande est valide, dans la guild où est exécutée la commande, une personne.
 
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
 📰 | Pour l'utiliser cette commande, s'il vous plaît, veuillez voir [!attribute role](#attribute-role) si vous êtes le propriétaire du serveur.
+
 
 ***
 
@@ -65,7 +70,9 @@
 ```
 ❓ | Permet d'attribué des rôles pour le système du bot et permet d'attribué des permissions d’exécuté des commandes si le champs n'est pas vide (`!attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" ""`)
 
+
 ***
+
 
 #### `!edit`
 > Utilisation 👉 `!edit <subcommand>`
@@ -76,7 +83,9 @@
 #### Les sous commandes disponible.
 * [!edit role](#edit-role)
 
+
 ***
+
 
 #### `!edit role`
 > Utilisation 👉 `!edit role <role_id> <section> <edit_value>`
@@ -95,7 +104,9 @@
 
 ❌ | Si une valeur entrer est incorrecte, le bot vous renvoie un message d'erreur.
 
+
 ***
+
 
 #### `!get`
 ```command
@@ -105,7 +116,9 @@
 #### Les sous commandes disponible.
 * [!get roles](#get-roles)
 
+
 ***
+
 
 #### `!get roles`
 ```command
