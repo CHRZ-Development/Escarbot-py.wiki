@@ -239,6 +239,6 @@ Output:
 ❓ | Permet de faire une liste des rôles déjà attribué.
 
 ❌ 1. Si aucun nom est spécifier, lors de l'affichage du rôle dans `role_name`, il y aura `NameError`
-   2. Cette commande vous renvoie une erreur si vous n'avez pas les permissions, si vous avez rentrer un mauvais identifiant.
+2. Cette commande vous renvoie une erreur si vous n'avez pas les permissions, si vous avez rentrer un mauvais identifiant.
 
 📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
