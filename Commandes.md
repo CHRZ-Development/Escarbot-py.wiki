@@ -60,3 +60,17 @@
 > !attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" "mute,ban,ping"
 ```
 ❓ | Permet d'attribué des rôles pour le système du bot et permet d'attribué des permissions d’exécuté des commandes si le champs n'est pas vide (`!attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" ""`)
+
+***
+
+#### `!edit`
+
+
+***
+
+#### `!edit role`
+> Utilisation 👉 `!edit role <role_id> <section> <edit_value>`
+```command
+> !edit role 858744442462666753 can_execute_command "mute,ban,ping"
+```
+❓ | Permets de modifier des informations qui ont été enregistrées grâce à `! attribute`, des informations mauvaises ou changées par le propriétaire ou un membre de l'équipe de modération ou/et administratrices
