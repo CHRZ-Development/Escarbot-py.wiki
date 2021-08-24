@@ -1,5 +1,12 @@
 # Section commandes
 
+## Sommaires
+* [!ban](#ban)
+* [!unban](#unban)
+* [!mute](#mute)
+* [!attribute](#attribute)
+   * [!attribute rôle](#attribute-role)
+
 ##### `!ban`
 > Utilisation: `!ban <member_id> <days> <reason>`
 ```command
