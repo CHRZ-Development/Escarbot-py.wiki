@@ -17,7 +17,7 @@
 > !ban 302050872383242240 1 "Python est le meilleurs langage"
 ```
 ❓ | Permets de bannir, si ID de l'utilisateur spécifié dans la commande est valide, dans la guild où est exécutée la commande, une personne.
-
+📰 | Pour l'utiliser cette commande, s'il vous plaît, veuillez voir [!attribute role](#attribute-role) si vous êtes le propriétaire du serveur.
 
 ***
 
