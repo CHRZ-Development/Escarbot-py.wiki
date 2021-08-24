@@ -8,23 +8,23 @@
 ***
 
 ### 🤔 Comment l'ajouté ?
-**Si vous êtes sur cette partie de la documentation 😊, vous êtes intéressé par mon Bot pour le mettre dans votre serveur. 😄**
+> Si vous êtes sur cette partie de la documentation 😊, vous êtes intéressé par mon Bot pour le mettre dans votre serveur. 😄
 * Pour cela appuyé sur le lien ci-dessous: 👇
     * _https://discord.com/api/oauth2/authorize?client_id=858796291428974612&permissions=8&scope=applications.commands%20bot_
 
-* ❔ Vous avez cliquez ? 👌 Très bien ! Maintenant vous devez avoir cette page 👇
+1. ❔ Vous avez cliquez ? 👌 Très bien ! Maintenant vous devez avoir cette page 👇
 
 ![Illustration join1](https://eapi.pcloud.com/getpubthumb?code=XZXuq0ZAzcfg3bxY9zmiX93POn9PL0FD3ey&linkpassword=undefined&size=413x613&crop=0&type=auto)
 
-* Ensuite, choisissez votre serveur Discord pour ajouté Escarbot !
+2. Ensuite, choisissez votre serveur Discord pour ajouté Escarbot !
 
 ![Illustration join2](https://eapi.pcloud.com/getpubthumb?code=XZzuq0Z3F7EzRixxR5i9HPqyxAgaXYoREUk&linkpassword=undefined&size=391x79&crop=0&type=auto)
 
-* ❔ Vous avez sélectionnez votre serveur ? 😉 Super, désormais cliquez sur `autoriser` qui permet de mettre les bonnes permissions que le bot pourra avoir.
+3. ❔ Vous avez sélectionnez votre serveur ? 😉 Super, désormais cliquez sur `autoriser` qui permet de mettre les bonnes permissions que le bot pourra avoir.
 
 ![Illustration join3](https://eapi.pcloud.com/getpubthumb?code=XZLuq0ZDRbLImXmAqRekASGqVuy1BUnrj2y&linkpassword=undefined&size=411x619&crop=0&type=auto)
 
-* ✅ Cochez `Vous n’êtes pas un Bot` et voilà Escarbot est dans votre serveur !
+4.  ✅ Cochez `Vous n’êtes pas un Bot` et voilà Escarbot est dans votre serveur !
 
 ### Comment l'utilisé ?
 > Le bot au début doit avoir une configuration particulière !
