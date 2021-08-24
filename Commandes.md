@@ -30,6 +30,9 @@ Permet de unban, dans la guild où est exécuté la commande, une personne.
 ```command
 > !mute 302050872383242240 1 "Tu utilise MEE6"
 ```
+Permets si ID de l'utilisateur spécifié dans la commande est valide, d'enlever les permissions d'envoyer les messages
+
+***
 
 ##### `!attribute role`
 * Utilisation: `!attribute role <role_id> <emoji_label> <information> <permission>`
