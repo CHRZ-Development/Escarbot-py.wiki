@@ -6,6 +6,8 @@
 * [!mute](#mute)
 * [!attribute](#attribute)
    * [!attribute rôle](#attribute-role)
+*[!edit](#edit)
+*[!get](#get)
 
 
 #### `!ban`
@@ -105,7 +107,7 @@
 
 #### `!get roles`
 ```command
-> !get roles `Optionnal: <roles_id>`
+> !get roles Optionnal: <roles_id>
 ```
 ❓ | Permet de faire une liste des rôles déjà attribué.
 
