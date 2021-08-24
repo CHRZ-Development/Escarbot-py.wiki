@@ -2,6 +2,7 @@
 
 
 ## Sommaires
+* [!ping](#ping)
 * [!ban](#ban)
 * [!unban](#unban)
 * [!mute](#mute)
@@ -11,6 +12,17 @@
    * [!edit role](#edit-role)
 * [!get](#get)
    * [!get roles](#get-roles)
+
+#### `!ping`
+> Utilisation 👉 `!ping`
+```command
+> !ping
+```
+Output:
+![Output-ping-command](https://eapi.pcloud.com/getpubthumb?code=XZNV60Z6yUuMeGIb8zdigFcKo7WARw1jbey&linkpassword=undefined&size=443x157&crop=0&type=auto)
+
+
+***
 
 
 #### `!ban`
