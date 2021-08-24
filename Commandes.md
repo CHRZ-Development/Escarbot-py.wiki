@@ -3,6 +3,7 @@
 
 ## Sommaires
 * [!ping | /ping](#ping--ping)
+* [!serverinfo | /serverinfo](#serverinfo--serverinfo)
 * [!ban](#ban)
 * [!unban](#unban)
 * [!mute](#mute)
@@ -26,6 +27,27 @@ Output:
 ![Output-ping-command](https://eapi.pcloud.com/getpubthumb?code=XZNV60Z6yUuMeGIb8zdigFcKo7WARw1jbey&linkpassword=undefined&size=443x157&crop=0&type=auto)
 
 ❓ | Permets de calculé la latence entre l'envoie et la réception d'une donnée
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Pour l'utiliser cette commande, s'il vous plaît, veuillez voir [!attribute role](#attribute-role) si vous êtes le propriétaire du serveur.
+
+
+***
+
+
+#### `!serverinfo` | `/serverinfo`
+```command
+> !serverinfo
+```
+```command
+> /serverinfo
+```
+Output:
+
+![Output-serverinfo-command](https://eapi.pcloud.com/getpubthumb?code=XZ8z60Z3Hae3kGoLFjML3mYWKlPWHcUhSzX&linkpassword=undefined&size=633x374&crop=0&type=auto)
+
+❓ | Permets d'avoir des informations non disponible et en détails grâce à cette commande
 
 ❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
 
