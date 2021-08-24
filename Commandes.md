@@ -18,10 +18,10 @@
 #### `!ping` | `/ping`
 > Utilisation 👉 `!ping` or `/ping`
 ```command
-> !ping
+!ping
 ```
 ```command
-> /ping
+/ping
 ```
 Output:
 
@@ -40,10 +40,10 @@ Output:
 #### `!serverinfo` | `/serverinfo`
 > Utilisation 👉 `!serverinfo` or `/serverinfo`
 ```command
-> !serverinfo
+!serverinfo
 ```
 ```command
-> /serverinfo
+/serverinfo
 ```
 Output:
 
@@ -62,10 +62,10 @@ Output:
 #### `!userinfo` | `/userinfo`
 > Utilisation 👉 `!userinfo` or `/userinfo`
 ```command
-> !serverinfo @JeSuisUnUser or 302050872383242240 
+!serverinfo @JeSuisUnUser or 302050872383242240 
 ```
 ```command
-> /serverinfo @JeSuisUnUser or 302050872383242240 
+/serverinfo @JeSuisUnUser or 302050872383242240 
 ```
 Output:
 
@@ -84,7 +84,7 @@ Output:
 #### `!ban`
 > Utilisation 👉 `!ban <member_id> <days> <reason>`
 ```command
-> !ban 302050872383242240 1 "Python est le meilleurs langage"
+!ban 302050872383242240 1 "Python est le meilleurs langage"
 ```
 ❓ | Permets de bannir, si ID de l'utilisateur spécifié dans la commande est valide, dans la guild où est exécutée la commande, une personne.
 
@@ -105,7 +105,7 @@ Output:
 #### `!unban`
 > Utilisation 👉 `!unban <role_id>`
 ```command
-> !unban 302050872383242240
+!unban 302050872383242240
 ```
 ❓ | Permet de unban, dans la guild où est exécuté la commande, une personne.
 
@@ -120,7 +120,7 @@ Output:
 #### `!mute`
 > Utilisation 👉 `!mute <member_id> <hours> <reason>
 ```command
-> !mute 302050872383242240 1 "Tu utilise MEE6"
+!mute 302050872383242240 1 "Tu utilise MEE6"
 ```
 ❓ | Permets, si ID de l'utilisateur spécifié dans la commande est valide, d'enlever les permissions d'envoyer les messages
 
@@ -135,7 +135,7 @@ Output:
 #### `!attribute`
 > Utilisation 👉 `!attribute <subcommand>`
 ```command
-> !attribute role ...
+!attribute role ...
 ```
 ❓ | Permet d'attribué de nombreuse choses.
 
@@ -153,7 +153,7 @@ Output:
 #### `!attribute role`
 > Utilisation 👉 `!attribute role <role_id> <emoji_label> <information> <permission>`
 ```command
-> !attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" "mute,ban,ping"
+!attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" "mute,ban,ping"
 ```
 ❓ | Permet d'attribué des rôles pour le système du bot et permet d'attribué des permissions d’exécuté des commandes si le champs n'est pas vide (`!attribute role 858744442462666753 ❔ "Ce rôle permet de faire rien" ""`)
 
@@ -170,7 +170,7 @@ Output:
 #### `!edit`
 > Utilisation 👉 `!edit <subcommand>`
 ```command
-> !edit role ...
+!edit role ...
 ```
 ❓ | Permet de modifié des valeurs sur de nombreuse choses.
 
@@ -188,7 +188,7 @@ Output:
 #### `!edit role`
 > Utilisation 👉 `!edit role <role_id> <section> <edit_value>`
 ```command
-> !edit role 858744442462666753 can_execute_command "mute,ban,ping"
+!edit role 858744442462666753 can_execute_command "mute,ban,ping"
 ```
 ❓ | Permets de modifier des informations qui ont été enregistrées grâce à `!attribute role`, des informations mauvaises ou changées par le propriétaire ou un membre de l'équipe de modération ou/et administratrices.
 
@@ -212,7 +212,7 @@ Output:
 #### `!get`
 > Utilisation 👉 `!get <subcommand>`
 ```command
-> !get roles ...
+!get roles ...
 ```
 ❓ | Permet de prendre des informations sur de nombreuse choses.
 
@@ -230,7 +230,7 @@ Output:
 #### `!get roles`
 > Utilisation 👉 `!get roles Optionnal: <list_roles>`
 ```command
-> !get roles Optionnal: "879152886486016030,879149943179345920"
+!get roles Optionnal: "879152886486016030,879149943179345920"
 ```
 Output:
 
