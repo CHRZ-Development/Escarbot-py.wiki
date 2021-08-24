@@ -2,7 +2,7 @@
 
 
 ## Sommaires
-* [!ping | /ping](#ping)
+* [!ping | /ping](#ping--ping)
 * [!ban](#ban)
 * [!unban](#unban)
 * [!mute](#mute)
