@@ -88,4 +88,5 @@
 * `info`
 
 ❗ | Pour la valeurs `can_execute_command` vous devez faire comme cette exemple `"ping,serverinfo"` pour attribué plusieurs commandes pour ce rôle.
+
 ❌ | Si une valeur entrer est incorrecte, le bot vous renvoie un message d'erreur.
