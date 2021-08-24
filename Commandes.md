@@ -64,7 +64,13 @@
 ***
 
 #### `!edit`
-
+> Utilisation 👉 `!edit <subcommand>`
+```command
+> !edit role ...
+```
+❓ | Permet de modifié des valeurs sur de nombreuse choses.
+#### Les sous commandes disponible.
+* [!editrole](#edit-role)
 
 ***
 
