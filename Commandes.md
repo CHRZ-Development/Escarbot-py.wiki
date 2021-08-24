@@ -6,10 +6,8 @@
 * [!mute](#mute)
 * [!attribute](#attribute)
    * [!attribute rôle](#attribute-role)
-
-*[!edit](#edit)
-*[!get](#get)
-
+* [!edit](#edit)
+* [!get](#get)
 
 #### `!ban`
 > Utilisation 👉 `!ban <member_id> <days> <reason>`
