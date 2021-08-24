@@ -81,8 +81,9 @@
 ```
 ❓ | Permets de modifier des informations qui ont été enregistrées grâce à `!attribute`, des informations mauvaises ou changées par le propriétaire ou un membre de l'équipe de modération ou/et administratrices
 #### Les valeurs qui peuvent êtres modifier:
-* **role_name**
-* **role_id**
-* **emoji**
-* **info**
-* **can_execute_command**
+* `can_execute_command`
+* `role_name`
+* `role_id`
+* `emoji`
+* `info`
+❗ | Pour la valeurs `can_execute_command` vous devez faire comme cette exemple `"ping,serverinfo"` pour attribué plusieurs commandes pour ce rôle
