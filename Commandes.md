@@ -108,4 +108,5 @@
 > !get roles `Optionnal: <roles_id>`
 ```
 ❓ | Permet de faire une liste des rôles déjà attribué.
+
 ❌ | Si aucun nom est spécifier, lors de l'affichage du rôle dans role_name, il y aura `NameError`
