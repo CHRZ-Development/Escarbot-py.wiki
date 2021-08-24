@@ -5,9 +5,11 @@
 * [!unban](#unban)
 * [!mute](#mute)
 * [!attribute](#attribute)
-   * [!attribute rôle](#attribute-role)
+   * [!attribute role](#attribute-role)
 * [!edit](#edit)
+   * [!edit role](#edit-role)
 * [!get](#get)
+   * [!get roles](#get-roles)
 
 #### `!ban`
 > Utilisation 👉 `!ban <member_id> <days> <reason>`
