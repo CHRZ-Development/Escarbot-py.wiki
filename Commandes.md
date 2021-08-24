@@ -86,4 +86,5 @@
 * `role_id`
 * `emoji`
 * `info`
+
 ❗ | Pour la valeurs `can_execute_command` vous devez faire comme cette exemple `"ping,serverinfo"` pour attribué plusieurs commandes pour ce rôle
