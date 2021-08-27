@@ -26,6 +26,9 @@
 
 4.  ✅ Cochez `Vous n’êtes pas un Bot` et voilà Escarbot est dans votre serveur !
 
+5. 💬 Une fois ceci fait, vous devez avoir ce message sur votre serveur !
+![Illustration on_guild_join](https://eapi.pcloud.com/getpubthumb?code=XZd1U0Zluy3qLaUC2p5w9Y9TmkbDjlVWFCX&linkpassword=undefined&size=514x731&crop=0&type=auto)
+
 ### Comment l'utilisé ?
 > Le bot au début doit avoir une configuration particulière !
 
