@@ -10,6 +10,7 @@
 * [!mute](#mute)
 * [!attribute](#attribute)
    * [!attribute role](#attribute-role)
+   * [!attribute can_attribute_role](#attribute-can_attribute_role)
 * [!edit](#edit)
    * [!edit role](#edit-role)
 * [!get](#get)
@@ -161,6 +162,21 @@ Output:
 2. Certains rôles doivent avoir un nom générique pour lors de l’exécution de la commande ! Par exemple le rôle `mute`. Après avoir inscrit le rôle avec le nom générique vous pouvez le modifier le nom !
 
 ❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions.
+
+📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
+
+
+***
+
+
+#### `!attribute can_attribute_role`
+> Utilisation 👉 `!attribute can_attribute_role <page> <roles>`
+```command
+!attribute can_attribute_role "1" "858744442462666753"
+```
+❓ | Permet d'attribué des rôles au public.
+
+❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions ou quand il est déjà attribuée.
 
 📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
 
