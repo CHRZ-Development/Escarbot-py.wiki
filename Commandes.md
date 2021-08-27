@@ -176,6 +176,8 @@ Output:
 ```
 ❓ | Permet d'attribué des rôles au public.
 
+❗ | Vous pouvez crée 5 pages de rôles
+
 ❌ | Cette commande vous renvoie une erreur si vous n'avez pas les permissions ou quand il est déjà attribuée.
 
 📰 | Si vous êtes le propriétaire du serveur, vous seul pouvez l’exécutez.
