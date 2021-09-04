@@ -2,6 +2,7 @@
 
 
 ## Sommaires
+* [!help  |  /help](#help--help)
 * [!ping  |  /ping](#ping--ping)
 * [!serverinfo  |  /serverinfo](#serverinfo--serverinfo)
 * [!userinfo  |  /userinfo](#userinfo--userinfo)
@@ -15,6 +16,22 @@
    * [!edit role](#edit-role)
 * [!get](#get)
    * [!get roles](#get-roles)
+
+
+#### `!help` | `/help`
+> Utilisation 👉 `!help` or `/help`
+```command
+!help
+```
+```command
+/help
+```
+
+❓ | Permets d'avoir une version plus rapide du Wiki avec peut d'information détaillé
+
+
+***
+
 
 #### `!ping` | `/ping`
 > Utilisation 👉 `!ping` or `/ping`
