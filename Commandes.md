@@ -11,6 +11,7 @@
 * [!mute](#mute)
 * [!attribute](#attribute)
    * [!attribute role](#attribute-role)
+   * [!attribute channel](#attribute-channel)
    * [!attribute can_attribute_role](#attribute-can_attribute_role)
 * [!edit](#edit)
    * [!edit role](#edit-role)
